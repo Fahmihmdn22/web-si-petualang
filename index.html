@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SI PETUALANG — Jelajahi Alam, Temukan Pengalaman.</title>
+    <meta
+      name="description"
+      content="Si Petualang merupakan platform informasi pendakian yang membantu para pencinta alam menemukan destinasi, mempersiapkan perjalanan, dan mengenal berbagai keindahan gunung di Indonesia."
+    />
+    <meta property="og:title" content="SI PETUALANG — Jelajahi Alam, Temukan Pengalaman." />
+    <meta
+      property="og:description"
+      content="Platform informasi dan panduan pendakian gunung di Indonesia. Temukan destinasi, kenali jalur, dan persiapkan perjalananmu."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+    <!-- A. NAVBAR -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#beranda" class="brand-logo" aria-label="Beranda SI PETUALANG">
+          <svg
+            class="brand-mark"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M3 19L9.5 6L14 14L17 9.5L21 19H3Z"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <span>SI PETUALANG</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navigasi utama">
+          <ul class="nav-list">
+            <li><a href="#beranda" class="nav-link is-active" data-nav="beranda">Beranda</a></li>
+            <li><a href="#jelajahi-gunung" class="nav-link" data-nav="jelajahi-gunung">Jelajahi Gunung</a></li>
+            <li><a href="#panduan" class="nav-link" data-nav="panduan">Panduan</a></li>
+            <li><a href="#artikel" class="nav-link" data-nav="artikel">Artikel</a></li>
+            <li><a href="#tentang-kami" class="nav-link" data-nav="tentang-kami">Tentang Kami</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#jelajahi-gunung" class="btn btn-primary btn-nav">Jelajahi Sekarang</a>
+          <button
+            type="button"
+            class="hamburger-btn"
+            id="hamburger-btn"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Panel -->
+      <div class="mobile-menu" id="mobile-menu" hidden>
+        <nav class="mobile-nav" aria-label="Navigasi seluler">
+          <a href="#beranda" class="mobile-nav-link is-active" data-nav="beranda">Beranda</a>
+          <a href="#jelajahi-gunung" class="mobile-nav-link" data-nav="jelajahi-gunung">Jelajahi Gunung</a>
+          <a href="#panduan" class="mobile-nav-link" data-nav="panduan">Panduan</a>
+          <a href="#artikel" class="mobile-nav-link" data-nav="artikel">Artikel</a>
+          <a href="#tentang-kami" class="mobile-nav-link" data-nav="tentang-kami">Tentang Kami</a>
+          <a href="#jelajahi-gunung" class="btn btn-primary mobile-nav-cta">Jelajahi Sekarang</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- B. HERO SECTION -->
+      <section class="hero" id="beranda">
+        <div class="hero-media">
+          <img
+            src="assets/images/semeru-hero.jpg"
+            alt="Panorama matahari terbit di kaldera Tengger dan puncak Gunung Semeru, Jawa Timur"
+            class="hero-img"
+            referrerpolicy="no-referrer"
+            onerror="this.style.display='none'; this.parentElement.classList.add('has-fallback');"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-text-block">
+            <p class="hero-kicker">EXPLORE THE NATURE</p>
+            <h1 class="hero-title">Temukan Petualangan di Setiap Puncak.</h1>
+            <p class="hero-desc">
+              Jelajahi keindahan gunung Indonesia, temukan jalur pendakian, dan persiapkan perjalananmu bersama Si Petualang.
+            </p>
+            <div class="hero-actions">
+              <a href="#jelajahi-gunung" class="btn btn-primary">Jelajahi Gunung</a>
+              <a href="#panduan" class="btn btn-outline-light">Pelajari Panduan</a>
+            </div>
+          </div>
+
+          <div class="hero-overview-bar" aria-label="Ringkasan informasi platform">
+            <div class="overview-item">
+              <span class="overview-value tabular-nums">6</span>
+              <span class="overview-label">Destinasi Gunung Pilihan</span>
+            </div>
+            <div class="overview-divider" aria-hidden="true"></div>
+            <div class="overview-item">
+              <span class="overview-value tabular-nums">5</span>
+              <span class="overview-label">Panduan Persiapan Pemula</span>
+            </div>
+            <div class="overview-divider" aria-hidden="true"></div>
+            <div class="overview-item">
+              <span class="overview-value tabular-nums">12</span>
+              <span class="overview-label">Daftar Cek Perlengkapan</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. SECTION PENGENALAN -->
+      <section class="section section-intro" id="tentang-kami">
+        <div class="container intro-grid">
+          <div class="intro-media reveal">
+            <figure class="editorial-figure">
+              <div class="img-frame ratio-4-3">
+                <img
+                  src="assets/images/gunung-merbabu.jpg"
+                  alt="Pendaki menyusuri punggungan sabana Gunung Merbabu dengan latar Gunung Merapi, Jawa Tengah"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'; this.parentElement.classList.add('has-fallback');"
+                />
+                <div class="img-fallback" aria-hidden="true">
+                  <span>Jalur Sabana Gunung Merbabu</span>
+                </div>
+              </div>
+              <figcaption class="editorial-caption">
+                Sabana Gunung Merbabu, Jawa Tengah · Referensi lanskap pegunungan Nusantara
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="intro-body reveal">
+            <p class="section-label">TENTANG SI PETUALANG</p>
+            <h2 class="section-title">Setiap perjalanan punya cerita untuk dijelajahi.</h2>
+            <p class="section-lead">
+              Indonesia memiliki banyak gunung dengan keindahan dan karakteristik yang berbeda. Si Petualang hadir untuk membantu kamu mengenal berbagai destinasi pendakian serta mempersiapkan perjalanan dengan informasi yang lebih mudah dipahami.
+            </p>
+            <p class="intro-subtext">
+              Dari pendaki pemula yang menyiapkan perjalanan pertamanya hingga komunitas pecinta alam yang merencanakan ekspedisi baru, kami menyajikan profil gunung, panduan persiapan, dan daftar perlengkapan dalam satu tempat yang terstruktur.
+            </p>
+            <div class="info-disclaimer">
+              <p>
+                <strong>Catatan Informasi Resmi:</strong> Si Petualang adalah platform referensi pendakian independen. Sebelum berangkat, selalu periksa status buka-tutup jalur, kuota pendaki, tarif resmi, dan prakiraan cuaca langsung melalui pengelola taman nasional atau basecamp setempat.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. JELAJAHI GUNUNG -->
+      <section class="section section-surface" id="jelajahi-gunung">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">DESTINASI PILIHAN</p>
+            <h2 class="section-title">Temukan gunung yang ingin kamu jelajahi.</h2>
+            <p class="section-desc">
+              Kenali berbagai destinasi pendakian di Indonesia dan temukan informasi yang sesuai dengan rencana perjalananmu.
+            </p>
+          </div>
+
+          <!-- Filter & Search Controls -->
+          <form class="catalog-controls reveal" id="catalog-filter-form" onsubmit="return false;" aria-label="Pencarian dan filter destinasi gunung">
+            <div class="control-group control-search">
+              <label for="mountain-search" class="control-label">Cari nama gunung</label>
+              <div class="search-input-wrap">
+                <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                </svg>
+                <input
+                  type="search"
+                  id="mountain-search"
+                  name="search"
+                  class="form-control"
+                  placeholder="Contoh: Prau, Rinjani, Semeru..."
+                  autocomplete="off"
+                />
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label for="province-filter" class="control-label">Provinsi</label>
+              <select id="province-filter" name="province" class="form-control">
+                <option value="all">Semua Provinsi</option>
+                <option value="Jawa Tengah">Jawa Tengah</option>
+                <option value="Jawa Barat">Jawa Barat</option>
+                <option value="Jawa Timur">Jawa Timur</option>
+                <option value="Nusa Tenggara Barat">Nusa Tenggara Barat</option>
+              </select>
+            </div>
+
+            <div class="control-group">
+              <label for="elevation-filter" class="control-label">Kategori Ketinggian</label>
+              <select id="elevation-filter" name="elevation" class="form-control">
+                <option value="all">Semua Ketinggian</option>
+                <option value="under-2800">Di bawah 2.800 mdpl</option>
+                <option value="2800-3200">2.800 – 3.200 mdpl</option>
+                <option value="above-3200">Di atas 3.200 mdpl</option>
+              </select>
+            </div>
+
+            <div class="control-group control-reset">
+              <button type="button" id="reset-filters-btn" class="btn btn-secondary">
+                Reset Filter
+              </button>
+            </div>
+          </form>
+
+          <div class="catalog-meta">
+            <p id="catalog-count" class="catalog-count" aria-live="polite">
+              Menampilkan 6 destinasi gunung
+            </p>
+          </div>
+
+          <!-- Dynamic Mountain Cards Grid -->
+          <div class="mountain-grid" id="mountain-grid"></div>
+
+          <!-- Empty Filter State -->
+          <div class="empty-state" id="mountain-empty" hidden>
+            <h3>Tidak ada gunung yang sesuai dengan filter kamu.</h3>
+            <p>Coba ubah kata kunci pencarian atau pilih kategori provinsi dan ketinggian lainnya.</p>
+            <button type="button" id="empty-reset-btn" class="btn btn-primary">Tampilkan Semua Gunung</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- F. PANDUAN PENDAKIAN -->
+      <section class="section" id="panduan">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">PERSIAPAN PENDAKIAN</p>
+            <h2 class="section-title">Persiapkan perjalananmu dengan lebih baik.</h2>
+            <p class="section-desc">
+              Pelajari lima pilar dasar sebelum melangkah ke jalur pendakian agar perjalanan lebih aman, nyaman, dan bertanggung jawab.
+            </p>
+          </div>
+
+          <div class="guide-layout">
+            <div class="guide-list" id="guide-list" role="tablist" aria-label="Kategori panduan pendakian">
+              <!-- Rendered dynamically via JS -->
+            </div>
+
+            <article class="guide-reader reveal" id="guide-reader" aria-live="polite">
+              <!-- Active guide details rendered dynamically via JS -->
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- G. PERLENGKAPAN PENDAKIAN -->
+      <section class="section section-surface" id="perlengkapan">
+        <div class="container">
+          <div class="gear-header reveal">
+            <div class="gear-heading-col">
+              <p class="section-label">DAFTAR PERLENGKAPAN</p>
+              <h2 class="section-title">Perlengkapan yang perlu kamu siapkan.</h2>
+              <p class="section-desc">
+                Tandai perlengkapan yang sudah siap di tasmu. Progres checklist tersimpan otomatis di peramban ini.
+              </p>
+            </div>
+
+            <div class="gear-progress-panel">
+              <div class="gear-progress-top">
+                <span class="gear-progress-text" id="gear-progress-text">0 dari 12 perlengkapan siap</span>
+                <button type="button" class="btn-text-action" id="reset-gear-btn">Atur Ulang</button>
+              </div>
+              <div class="gear-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="gear-progressbar">
+                <div class="gear-progress-fill" id="gear-progress-fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="gear-categories" id="gear-categories">
+            <!-- Rendered dynamically via JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- H. ARTIKEL DAN CERITA -->
+      <section class="section" id="artikel">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">JURNAL PETUALANGAN</p>
+            <h2 class="section-title">Cerita, pengalaman, dan informasi dari alam.</h2>
+            <p class="section-desc">
+              Bacaan singkat dan praktis untuk membekali pemahamanmu sebelum menjejakkan kaki di jalur pendakian.
+            </p>
+          </div>
+
+          <div class="article-editorial-grid" id="article-grid">
+            <!-- Rendered dynamically via JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- I. CALL TO ACTION -->
+      <section class="cta-banner">
+        <div class="cta-media">
+          <img
+            src="assets/images/gunung-rinjani.jpg"
+            alt="Pemandangan Danau Segara Anak dari punggungan Gunung Rinjani, Lombok"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+            onerror="this.style.display='none'; this.parentElement.classList.add('has-fallback');"
+          />
+          <div class="cta-scrim" aria-hidden="true"></div>
+        </div>
+        <div class="container cta-content reveal">
+          <h2 class="cta-title">Petualangan berikutnya dimulai dari sini.</h2>
+          <p class="cta-desc">
+            Kenali destinasi, persiapkan perlengkapan, dan mulailah merencanakan perjalananmu.
+          </p>
+          <a href="#jelajahi-gunung" class="btn btn-primary">Mulai Jelajahi</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- J. FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#beranda" class="footer-logo">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M3 19L9.5 6L14 14L17 9.5L21 19H3Z"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>SI PETUALANG</span>
+          </a>
+          <p class="footer-tagline">Jelajahi Alam, Temukan Pengalaman.</p>
+          <p class="footer-desc">
+            Si Petualang merupakan platform informasi pendakian yang membantu para pencinta alam menemukan destinasi, mempersiapkan perjalanan, dan mengenal berbagai keindahan gunung di Indonesia.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Navigasi</h3>
+          <ul class="footer-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#jelajahi-gunung">Jelajahi Gunung</a></li>
+            <li><a href="#panduan">Panduan</a></li>
+            <li><a href="#perlengkapan">Perlengkapan</a></li>
+            <li><a href="#artikel">Artikel</a></li>
+            <li><a href="#tentang-kami">Tentang Kami</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Panduan Utama</h3>
+          <ul class="footer-links">
+            <li><a href="#panduan" data-guide-jump="persiapan-fisik">Persiapan Fisik</a></li>
+            <li><a href="#panduan" data-guide-jump="perlengkapan-pendakian">Perlengkapan Pendakian</a></li>
+            <li><a href="#panduan" data-guide-jump="perencanaan-perjalanan">Perencanaan Perjalanan</a></li>
+            <li><a href="#panduan" data-guide-jump="keselamatan-gunung">Keselamatan di Gunung</a></li>
+            <li><a href="#panduan" data-guide-jump="etika-kelestarian">Etika &amp; Kelestarian Alam</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Kontak &amp; Komunitas</h3>
+          <ul class="footer-contact">
+            <li>Email: <a href="mailto:halo@sipetualang.id">halo@sipetualang.id</a></li>
+            <li>Redaksi Informasi Pendakian Indonesia</li>
+          </ul>
+          <div class="footer-socials" aria-label="Media sosial Si Petualang">
+            <a href="#kontak-instagram" class="social-link" data-social="Instagram" aria-label="Instagram Si Petualang (placeholder)">Instagram</a>
+            <span aria-hidden="true">·</span>
+            <a href="#kontak-youtube" class="social-link" data-social="YouTube" aria-label="YouTube Si Petualang (placeholder)">YouTube</a>
+            <span aria-hidden="true">·</span>
+            <a href="#kontak-x" class="social-link" data-social="X" aria-label="X Si Petualang (placeholder)">X</a>
+          </div>
+          <p class="footer-notice" id="social-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="footer-copy">
+          &copy; <span id="current-year"></span> SI PETUALANG. Seluruh informasi bersifat panduan umum—konfirmasi regulasi terbaru kepada pengelola resmi gunung terkait.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button
+      type="button"
+      id="back-to-top"
+      class="back-to-top"
+      aria-label="Kembali ke atas halaman"
+      hidden
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m18 15-6-6-6 6"/>
+      </svg>
+    </button>
+
+    <!-- E. MODAL DETAIL GUNUNG -->
+    <div class="modal-backdrop" id="mountain-modal" role="dialog" aria-modal="true" aria-labelledby="mountain-modal-title" hidden>
+      <div class="modal-panel" tabindex="-1">
+        <button type="button" class="modal-close" id="mountain-modal-close" aria-label="Tutup detail gunung">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/>
+            <path d="m6 6 12 12"/>
+          </svg>
+        </button>
+        <div id="mountain-modal-body" class="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- MODAL DETAIL ARTIKEL -->
+    <div class="modal-backdrop" id="article-modal" role="dialog" aria-modal="true" aria-labelledby="article-modal-title" hidden>
+      <div class="modal-panel modal-panel-article" tabindex="-1">
+        <button type="button" class="modal-close" id="article-modal-close" aria-label="Tutup artikel">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/>
+            <path d="m6 6 12 12"/>
+          </svg>
+        </button>
+        <div id="article-modal-body" class="modal-body"></div>
+      </div>
+    </div>
+  </body>
+</html>
